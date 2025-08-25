@@ -1,0 +1,18 @@
+[
+  "age",
+  "liver_disease",
+  "aki",
+  "sepsis",
+  "potassium_max",
+  "cr_max",
+  "bun_max",
+  "hr_max",
+  "rr_max",
+  "spo2_min",
+  "mv",
+  "vasopressor",
+  "antibiotic",
+  "antiarrhythmic",
+  "diuretic",
+  "sedative"
+]
